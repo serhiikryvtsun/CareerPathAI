@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Головна</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { brand: { 50: '#eff6ff', 100: '#dbeafe', 600: '#2563eb', 700: '#1d4ed8', 900: '#1e3a8a' } }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <nav class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <a href="index.html" class="flex items-center gap-2 group">
+                    <div class="w-8 h-8 bg-brand-600 rounded-lg flex items-center justify-center text-white font-bold text-lg group-hover:bg-brand-700 transition">C</div>
+                    <span class="text-xl font-bold text-brand-900 tracking-tight">CareerPath<span class="text-brand-600">AI</span></span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-brand-600 font-semibold border-b-2 border-brand-600 py-1">Головна</a>
+                    <a href="#process" class="text-gray-600 hover:text-brand-600 transition py-1">Як це працює</a>
+                    <a href="tech.html" class="text-gray-600 hover:text-brand-600 transition py-1">Технології</a>
+                    <a href="demo.html" class="text-gray-600 hover:text-brand-600 transition py-1">Демо</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="demo.html" class="hidden md:inline-block text-brand-600 font-medium hover:text-brand-800">Увійти</a>
+                    <a href="demo.html" class="bg-brand-900 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-brand-700 transition shadow-lg shadow-blue-500/20 transform hover:-translate-y-0.5">Спробувати демо</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative overflow-hidden pt-20 pb-28 lg:pt-32">
+        <div class="absolute top-0 left-1/2 w-full -translate-x-1/2 h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-50 via-white to-white -z-10"></div>
+        <div class="absolute top-20 right-0 w-72 h-72 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+        <div class="absolute top-20 left-0 w-72 h-72 bg-purple-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="inline-flex items-center px-4 py-1.5 rounded-full border border-blue-200 bg-blue-50 text-blue-700 text-sm font-semibold mb-8 animate-fade-in-up">
+                <span class="w-2 h-2 bg-blue-600 rounded-full mr-2 animate-pulse"></span>
+                🚀 Проект бере участь у відборі USF
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-gray-900 mb-8 leading-tight">
+                Конвертуємо бойовий досвід <br class="hidden md:block" />
+                у <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">IT-кар'єру</span>
+            </h1>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Перша в Україні AI-платформа, що створює персональний графік навчання.
+                Ми відсіюємо зайве та фокусуємось лише на "skills gap" — навичках, яких вам не вистачає для роботи.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="demo.html" class="px-8 py-4 bg-brand-600 text-white rounded-xl font-bold text-lg hover:bg-brand-700 transition shadow-xl shadow-blue-500/30 flex items-center justify-center gap-2">
+                    Пройти діагностику <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="tech.html" class="px-8 py-4 bg-white text-gray-700 border border-gray-200 rounded-xl font-bold text-lg hover:bg-gray-50 transition flex items-center justify-center gap-2">
+                    <i class="fas fa-code"></i> Огляд технологій
+                </a>
+            </div>
+
+            <div class="mt-16 pt-8 border-t border-gray-100 grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-3xl font-bold text-gray-900">40%</div>
+                    <div class="text-sm text-gray-500">Швидше навчання</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-gray-900">100%</div>
+                    <div class="text-sm text-gray-500">Безкоштовно для УБД</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-gray-900">24/7</div>
+                    <div class="text-sm text-gray-500">AI Ментор</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-gray-900">PWA</div>
+                    <div class="text-sm text-gray-500">Робота без інтернету</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-base text-brand-600 font-semibold tracking-wide uppercase">Проблема</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Чому звичайні курси не працюють?
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Традиційна освіта пропонує лінійний підхід "для всіх", ігноруючи унікальний бекграунд людини.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-red-100 rounded-xl flex items-center justify-center text-red-600 text-2xl mb-6">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Втрата часу</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Курси змушують вчити все з нуля. Оператор дронів не повинен витрачати тижні на вивчення того, що таке "комп'ютерна мережа".
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-xl flex items-center justify-center text-yellow-600 text-2xl mb-6">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Ігнорування Soft Skills</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Військовий досвід — це лідерство, стресостійкість та робота в команді. Звичайні платформи не вміють "конвертувати" це в резюме.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition duration-300">
+                    <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 text-2xl mb-6">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Відсутність адаптивності</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Якщо ви пропустили тему через відключення світла або службу, група йде далі, а ви відстаєте. Наша система чекає на вас.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-24 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Розумний шлях до нової професії</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Наш алгоритм на базі графових баз даних та NLP (обробки природної мови) робить процес максимально персоналізованим.
+                    </p>
+
+                    <div class="space-y-8">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center w-12 h-12 rounded-full bg-brand-100 text-brand-600 font-bold text-xl">1</div>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-lg font-bold text-gray-900">Діагностика навичок</h3>
+                                <p class="mt-2 text-gray-600">Завантажте резюме або опишіть свій досвід у чаті. AI проаналізує ваші сильні сторони.</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center w-12 h-12 rounded-full bg-brand-100 text-brand-600 font-bold text-xl">2</div>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-lg font-bold text-gray-900">Побудова графу (Learning Graph)</h3>
+                                <p class="mt-2 text-gray-600">Система будує карту знань і прибирає "зелені" зони (те, що ви вже знаєте). Залишається лише "червоне".</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center w-12 h-12 rounded-full bg-brand-100 text-brand-600 font-bold text-xl">3</div>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-lg font-bold text-gray-900">Працевлаштування</h3>
+                                <p class="mt-2 text-gray-600">Генерація CV, симуляція співбесіди з AI-рекрутером та рекомендація вашого профілю партнерам.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-blue-200 to-cyan-200 rounded-full filter blur-3xl opacity-30 transform scale-90"></div>
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=1740&q=80" alt="Process" class="relative rounded-2xl shadow-2xl border-4 border-white transform rotate-2 hover:rotate-0 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">Для кого ми працюємо?</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-400"></i>
+                            <span class="text-lg text-gray-200">Ветерани, що повертаються до цивільного життя</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-400"></i>
+                            <span class="text-lg text-gray-200">Внутрішньо переміщені особи (ВПО)</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-check-circle text-green-400"></i>
+                            <span class="text-lg text-gray-200">Світчери, що прагнуть увійти в IT</span>
+                        </li>
+                    </ul>
+                    <div class="mt-8">
+                         <a href="demo.html" class="inline-block bg-white text-brand-900 px-6 py-3 rounded-lg font-bold hover:bg-gray-100 transition">Долучитись до платформи</a>
+                    </div>
+                </div>
+                <div class="bg-brand-800 p-8 rounded-2xl border border-brand-700 relative">
+                    <i class="fas fa-quote-right absolute top-6 right-6 text-brand-600 text-4xl opacity-50"></i>
+                    <p class="text-xl italic mb-6">"Я служив зв'язківцем. Думав, що в IT доведеться вчити все з нуля. CareerPath AI зарахував мої знання мереж і скоротив курс навчання з 6 до 2 місяців. Зараз я працюю Junior DevOps."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full overflow-hidden">
+                             <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <p class="font-bold">Андрій М.</p>
+                            <p class="text-sm text-brand-300">Ветеран, DevOps Engineer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-900">Часті запитання</h2>
+            <div class="space-y-4">
+                <div class="bg-white rounded-lg shadow-sm p-6">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Чи справді навчання безкоштовне?</h3>
+                    <p class="text-gray-600">Так, для ветеранів та учасників бойових дій доступ до повного функціоналу платформи є безкоштовним завдяки підтримці донорів та фондів.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-sm p-6">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Чи потрібні початкові знання в IT?</h3>
+                    <p class="text-gray-600">Ні. Система адаптується під ваш рівень. Якщо ви новачок, вона почне з основ. Якщо маєте досвід — пропустить легкі теми.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-sm p-6">
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Які професії можна опанувати?</h3>
+                    <p class="text-gray-600">Наразі доступні напрямки: QA (Тестування), Project Management, Frontend Development та Cyber Security Basics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Готові розпочати новий етап життя?</h2>
+            <p class="text-xl text-gray-600 mb-8">Пройдіть безкоштовну діагностику навичок прямо зараз та отримайте свій персональний план розвитку.</p>
+            <a href="demo.html" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-xl text-white bg-brand-600 hover:bg-brand-700 md:py-4 md:text-xl md:px-10 shadow-xl shadow-blue-500/30 transition transform hover:-translate-y-1">
+                Розпочати навчання
+            </a>
+            <p class="mt-4 text-sm text-gray-500">Не вимагає прив'язки картки • Конфіденційно</p>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="col-span-1 md:col-span-2">
+                <span class="text-2xl font-bold text-white tracking-tight">CareerPath<span class="text-brand-600">AI</span></span>
+                <p class="mt-4 text-sm max-w-xs">
+                    Соціальний освітній проект, спрямований на професійну адаптацію захисників України. Розроблено з використанням передових AI-технологій.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Платформа</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-white transition">Про нас</a></li>
+                    <li><a href="tech.html" class="hover:text-white transition">Технології</a></li>
+                    <li><a href="#" class="hover:text-white transition">Вакансії</a></li>
+                    <li><a href="#" class="hover:text-white transition">Партнерам</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Контакти</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="mailto:info@careerpath.ua" class="hover:text-white transition">info@careerpath.ua</a></li>
+                    <li><a href="#" class="hover:text-white transition">Telegram Bot</a></li>
+                    <li class="pt-2 flex gap-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-github text-xl"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-12 pt-8 border-t border-gray-800 text-center text-sm">
+            <p>&copy; 2024 CareerPath AI. Розроблено для подачі на грант USF.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

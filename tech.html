@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Технології</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { brand: { 600: '#2563eb', 900: '#1e3a8a' } }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <a href="index.html" class="text-2xl font-bold text-brand-900">CareerPath<span class="text-brand-600">AI</span></a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-brand-600 transition">Головна</a>
+                    <a href="tech.html" class="text-brand-600 font-semibold">Технології</a>
+                    <a href="demo.html" class="text-gray-600 hover:text-brand-600 transition">Демо Кабінет</a>
+                </div>
+                <a href="demo.html" class="bg-brand-900 text-white px-5 py-2.5 rounded-lg font-medium hover:bg-brand-600 transition">Спробувати демо</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-4xl mx-auto px-4 py-16">
+        <h1 class="text-4xl font-bold mb-6 text-gray-900">Як це працює під капотом?</h1>
+        <p class="text-xl text-gray-600 mb-12">
+            Ми не використовуємо шаблонні курси. Наша архітектура базується на динамічних графах знань (Knowledge Graphs) та обробці природної мови (NLP).
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-8 mb-16">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center text-2xl mb-4">🔍</div>
+                <h3 class="text-xl font-bold mb-3">1. NLP Parser</h3>
+                <p class="text-gray-600">
+                    Модель на базі spaCy та Transformers аналізує вхідні дані (резюме, опис військового досвіду). Система виділяє сутності (Skills, Tools, Soft Skills) і конвертує їх у векторний формат.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center text-2xl mb-4">🕸️</div>
+                <h3 class="text-xl font-bold mb-3">2. Skill Graph Engine</h3>
+                <p class="text-gray-600">
+                    Використовуючи графову базу даних (Neo4j), ми знаходимо зв'язки між наявними навичками та вимогами вакансій. Алгоритм Дейкстри розраховує найкоротший шлях навчання.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center text-2xl mb-4">🤖</div>
+                <h3 class="text-xl font-bold mb-3">3. Generative AI</h3>
+                <p class="text-gray-600">
+                    Інтеграція з OpenAI API дозволяє генерувати унікальні тестові завдання та проводити симуляції співбесід (Mock Interviews) у реальному часі.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center text-2xl mb-4">⚡</div>
+                <h3 class="text-xl font-bold mb-3">4. PWA Клієнт</h3>
+                <p class="text-gray-600">
+                    Frontend на React.js реалізований як Progressive Web App. Це дозволяє кешувати навчальні матеріали та працювати в режимі Offline (актуально при блекаутах).
+                </p>
+            </div>
+        </div>
+
+        <h2 class="text-2xl font-bold mb-8">Наш стек технологій</h2>
+        <div class="bg-gray-900 rounded-2xl p-8 text-white overflow-hidden relative">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div>
+                    <div class="font-mono text-blue-400 mb-2">Backend</div>
+                    <div class="font-bold text-lg">Python / FastAPI</div>
+                </div>
+                <div>
+                    <div class="font-mono text-blue-400 mb-2">Frontend</div>
+                    <div class="font-bold text-lg">React / Tailwind</div>
+                </div>
+                <div>
+                    <div class="font-mono text-blue-400 mb-2">Database</div>
+                    <div class="font-bold text-lg">PostgreSQL + Neo4j</div>
+                </div>
+                <div>
+                    <div class="font-mono text-blue-400 mb-2">AI Models</div>
+                    <div class="font-bold text-lg">PyTorch / OpenAI</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-white border-t border-gray-200 py-8 mt-12 text-center text-gray-500 text-sm">
+        &copy; 2024 CareerPath AI. Tech Department.
+    </footer>
+</body>
+</html>
